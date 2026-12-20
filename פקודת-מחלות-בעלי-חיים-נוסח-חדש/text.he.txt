@@ -571,6 +571,8 @@
 
 שחפת — Tuberculosis
 
+שפעת מקבוצה A — Influenza A
+
 תסמונת לב מימית (בבקר ובצאן) — Heartwater
 
 (2) מחלות בקר
@@ -641,8 +643,6 @@
 
 נחרת — Glanders
 
-שפעת הסוסים — Equine influenza
-
 (5) מחלות חזירים
 
 דבר חזירים אפריקני — African swine fever
@@ -690,10 +690,6 @@
 מיקופלסמה סינוביה בעופות — Avian mycoplasmosis (M. synoviae)
 
 סלמונלוזיס בעופות — Salmonellosis in birds
-
-שפעת העופות (בעלת פתוגניות גבוהה) — Highly pathogenic avian influenza
-
-שפעת העופות (בעלת פתוגניות נמוכה והדורשת דיווח) — Low pathogenic notifiable avian influenza - LPNAI
 
 (7) מחלות דגים
 
