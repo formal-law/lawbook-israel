@@ -507,8 +507,6 @@
 
 (1) מחלות של כמה סוגי בעלי חיים
 
-אבעבועות (בצאן, בסוסים ובגמלים) — Sheep, goat, horse and camel pox
-
 אכינוקוקוזיס — Echinococcosis/hydatidosis
 
 ברוצלוזיס — Brucellosis
@@ -602,6 +600,8 @@
 תיילריוזיס — Theileriosis
 
 (3) מחלות צאן
+
+אבעבועות צאן — Sheep, goat pox
 
 אגלקטיה מדבקת — Contagious agalactia
 
@@ -790,3 +790,9 @@
 נגיעות בנגיף נודה של מקרוברכיום רוזנברגיי (מחלת הזנב הלבן) — Infection with Macrobrachium rosenbergii nodavirus (white tail disease)
 
 נגיעות בנגיף אירידשנטי מספר 1 של מַעֲשִׂירֵי רֶגֶל — Infection with Decapod iridescent virus 1 (DIV1)
+
+(14) מחלות גמלים
+
+אבעבועות גמלים — Camel pox
+
+סינדרום נשימתי במזרח התיכון מנגיף קורונה — MIDDLE EAST RESPIRATORY SYNDROME CORONAVIRUS
