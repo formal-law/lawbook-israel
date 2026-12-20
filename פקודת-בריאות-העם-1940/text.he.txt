@@ -1845,6 +1845,12 @@
 
 22.3 | זיהום אחר |  | + |  | other infection
 
+22א | מחלת נגיף ההנטה |  |  |  | Hantavirus disease
+
+22א.1 | הנגרמת על ידי נגיף ההנטה מהסוג האנדי | + |  | + | Andes hantavirus (ANDV)
+
+22א.2 | הנגרמת על ידי נגיפי הנטה מסוג אחר |  | + |  | Other hantaviruses
+
 23 | ויבריו - כולרה | + |  | + | Vibrio cholerae
 
 24 | ויבריו שאינו כולרה - כל זיהום |  | + |  | Non-cholerae Vibrio infection
