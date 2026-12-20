@@ -1763,249 +1763,283 @@
 
 "דיווח מיידי" - מחלות המחייבות הודעה מיידית עם היוודען;
 
-"דיווח מכוח IHR" - מחלות בעלות חשיבות בין-לאומית המחייבות הודעה מיידית, לעניין תקנות הבריאות הבין-לאומיות (International Health Regulations (2005)) של ארגון הבריאות העולמי;
-
 "דיווח רגיל" - מחלות המחייבות הודעה עד 12 שעות מהיוודען.
 
 טבלה א': מחלות המחייבות הודעה אינדיווידואלית
 
-פרט | מחלה | מכוח תקנות בינלאומיות | מיידי | רגיל | בחשד | שם לועזי
+פרט | מחלה | מיידי | רגיל | בחשד | שם לועזי
 
-1 | אבעבועות הקוף |  | + |  | + | Monkeypox
+1 | אבעבועות הקוף | + |  | + | Monkeypox
 
-2 | אבעבועות רוח |  |  | + |  | Chickenpox
+2 | אבעבועות רוח |  | + |  | Chickenpox
 
-3 | אבעבועות שחורות | + | + |  | + | Smallpox
+3 | אבעבועות שחורות | + |  | + | Smallpox
 
-4 | אדמת |  |  | + |  | Rubella
+4 | אדמת |  | + |  | Rubella
 
-5 | אדמת, תסמונת מלידה |  |  | + |  | Rubella, Congenital syndrome
+5 | אדמת, תסמונת מלידה |  | + |  | Rubella, Congenital syndrome
 
-6 | אכינוקוקוזיס |  |  | + |  | Echinococcosis
+6 | אכינוקוקוזיס |  | + |  | Echinococcosis
 
-7 | אנטרובקטריצה העמיד לאנטיביוטיקה מקבוצת קרבפנם - כל תוצאת מעבדה חיובית |  |  | + |  | Enterobacteriaceae resistant to carbapenem class antibiotics - any positive lab result
+7 | אמבות חופשיות - זיהומים פולשניים מהמינים האלה: |  |  |  | Free-living Amoeba - Invasive infection of the following species:
 
-8 | אסכרה (קרמת) |  |  | + | + | Diphtheria
+7.1 | נגלריה פאולרי |  | + |  | naegleria fowleri
 
-9 | אשריכיה קולי (E. coli) המייצר ורוציטוטוקסין (שיגה טוקסין), לרבות סרוטיפ O157:H7 - כל זיהום |  |  | + |  | Verocytotoxin (shigatoxin) - producing E. coli, including O157:H7 serotype - any infection
+7.2 | אקנטאמבה |  | + |  | acanthamoeba spp
 
-10 | בוטוליזם |  | + |  |  | Botulism
+7.3 | באלמותיה מנדרילאריס |  | + |  | balamuthia mandrillaris
 
-11 | ברוצלוזיס |  |  | + |  | Brucellosis
+8 | אסכרה (קרמת) | + |  | + | Diphtheria
 
-12 | גחלת |  | + |  |  | Anthrax
+9 | אשריכיה קולי (E. coli) המייצר ורוציסטוטוקסין (שיגה טוקסין), לרבות סרוטיפ O157:H7 - כל זיהום |  | + |  | Verocytotoxin (shigatoxin) - producing E. coli, including O157:H7 serotype - any infection
 
-13 | גלנדרס מחיידק Burkholderia mallei |  | + |  |  | Glanders caused by Burkholderia mallei
+10 | בוטוליזם | + |  |  | Botulism
 
-14 | דבר |  |  |  |  | Plague
+11 | ברוצלוזיס |  | + |  | Brucellosis
 
-14.1 | נשימתי | + | + |  | + | pneumonic
+12 | גחלת | + |  | + | Anthrax
 
-14.2 | שאינו נשימתי |  | + |  |  | non-pneumonic
+13 | גלנדרס מחיידק Burkholderia mallei | + |  |  | Glanders caused by Burkholderia mallei
 
-15 | דלקת כבד נגיפית A - מחלה חדה |  |  | + |  | Hepatitis A - acute disease
+14 | דבר |  |  |  | Plague
 
-16 | דלקת כבד נגיפית B |  |  |  |  | Hepatitis B
+14.1 | נשימתי | + |  | + | pneumonic
 
-16.1 | מחלה חדה |  |  | + |  | acute disease
+14.2 | שאינו נשימתי | + |  |  | non-pneumonic
 
-16.2 | מחלה כרונית (נשאות) |  |  | + |  | chronic disease (carrier)
+15 | דלקת כבד נגיפית A - מחלה חדה |  | + |  | Hepatitis A - acute disease
 
-17 | דלקת כבד נגיפית C |  |  |  |  | Hepatitis C
+16 | דלקת כבד נגיפית B |  |  |  | Hepatitis B
 
-17.1 | מחלה חדה |  |  | + |  | acute disease
+16.1 | מחלה חדה |  | + |  | acute disease
 
-17.2 | מחלה כרונית (נשאות) |  |  | + |  | chronic disease (carrier)
+16.2 | מחלה כרונית (נשאות) |  | + |  | chronic disease (carrier)
 
-18 | דלקת כבד נגיפית E - מחלה חדה |  |  | + |  | Hepatitis E - acute disease
+17 | דלקת כבד נגיפית C |  |  |  | Hepatitis C
 
-19 | דלקת כבד נגיפית אחרת - מחלה חדה |  |  | + |  | Hepatitis - other acute viral disease
+17.1 | מחלה חדה |  | + |  | acute disease
 
-20 | דלקת מח חדה |  |  | + |  | Encephalitis - acute infection
+17.2 | מחלה כרונית (נשאות) |  | + |  | chronic disease (carrier)
 
-21 | דלקת עוצבה - חדה |  |  |  |  | Meningitis - acute
+18 | דלקת כבד נגיפית E - מחלה חדה |  | + |  | Hepatitis E - acute disease
 
-21.1 | חיידקית - מחוללים אחרים שאינם מוזכרים בטבלה |  |  | + |  | bacterial - other pathogens not listed in the table
+19 | דלקת כבד נגיפית אחרת - מחלה חדה |  | + |  | Hepatitis - other acute viral disease
 
-21.2 | נגיפית - כל המחוללים |  |  | + |  | viral - all pathogens
+20 | דלקת מוח חדה |  | + |  | Encephalitis - acute infection
 
-21.3 | מחולל אחר |  |  | + |  | other pathogen
+21 | דלקת קרום המוח - חדה |  |  |  | Meningitis - acute
 
-21.4 | מחולל לא ידוע |  |  | + |  | unknown pathogen
+21.1 | חיידקית - מחוללים אחרים שאינם מוזכרים בטבלה |  | + |  | bacterial - other pathogens not listed in the table
 
-22 | המופילוס אינפלואנזה b |  |  |  |  | Haemophilus influenza b
+21.2 | נגיפית - כל המחוללים |  | + |  | viral - all pathogens
 
-22.1 | דלקת עוצבה |  | + |  | + | meningitis
+21.3 | מחולל אחר |  | + |  | other pathogen
 
-22.2 | זיהום פולשני |  | + |  | + | invasive infection
+21.4 | מחולל לא ידוע |  | + |  | unknown pathogen
 
-22.3 | זיהום אחר |  |  | + |  | other infection
+22 | המופילוס אינפלואנזה b |  |  |  | Haemophilus influenza b
 
-23 | ויבריו - כולרה | + | + |  | + | Vibrio cholerae
+22.1 | דלקת קרום המוח | + |  | + | meningitis
 
-24 | ויבריו שאינו כולרה - כל זיהום |  |  | + |  | Non-cholerae Vibrio infection
+22.2 | זיהום פולשני אחר כולל אלח דם | + |  | + | Other invasive infections including sepsis
 
-25 | זיבה |  |  | + |  | Gonorrhea
+22.3 | זיהום אחר |  | + |  | other infection
 
-26 | זיקה |  |  |  |  | Zika
+23 | ויבריו - כולרה | + |  | + | Vibrio cholerae
 
-26.1 | זיהום בנגיף זיקה |  | + |  |  | Zika virus infection
+24 | ויבריו שאינו כולרה - כל זיהום |  | + |  | Non-cholerae Vibrio infection
 
-26.2 | תסמונת זיהום בנגיף הזיקה ביילוד |  | + |  |  | Congenital Zika virus syndrome
+25 | זיבה |  | + |  | Gonorrhea
 
-27 | חזרת |  |  | + |  | Mumps
+26 | זיקה |  |  |  | Zika
 
-28 | חצבת |  |  | + |  | Measles
+26.1 | זיהום בנגיף זיקה | + |  |  | Zika virus infection
 
-29 | טולרמיה |  | + |  |  | Tularemia
+26.2 | תסמונת זיהום בנגיף הזיקה ביילוד | + |  |  | Congenital Zika virus syndrome
 
-30 | כלבת |  | + |  | + | Rabies
+27 | חזרת |  | + |  | Mumps
 
-31 | כלמידיה טרכומטיס בדרכי השתן והמין |  |  | + |  | Chlamydia trachomatis - urogenital tract
+28 | חצבת | + |  | + | Measles
 
-32 | ליגיונלוזיס - כל מחלה |  |  | + |  | Legionellosis - all forms of disease
+29 | טולרמיה | + |  | + | Tularemia
 
-33 | לימפוגרנולומה ונראום |  |  | + |  | Lymphogranuloma venereum
+30 | כלבת | + |  | + | Rabies
 
-34 | ליסטריוזיס |  |  | + |  | Listeriosis
+31 | כלמידיה טרכומטיס בדרכי השתן והמין |  | + |  | Chlamydia trachomatis - urogenital tract
 
-35 | לישמניאזיס |  |  |  |  | Leishmaniasis
+32 | ליגיונלוזיס - כל מחלה |  | + |  | Legionellosis - all forms of disease
 
-35.1 | של העור |  |  | + |  | cutaneous
+33 | לימפוגרנולומה ונראום |  | + |  | Lymphogranuloma venereum
 
-35.2 | ויסצרלי (קלה אזר) |  |  | + |  | visceral (kala azar)
+34 | ליסטריוזיס | + |  |  | Listeriosis
 
-36 | לפטוספירוזיס |  |  | + |  | Leptospirosis
+35 | לישמניאזיס |  |  |  | Leishmaniasis
 
-37 | מחלת הנסן (צרעת) |  |  | + |  | Hansen's disease (leprosy)
+35.1 | של העור |  | + |  | cutaneous
 
-38 | מליודוזיס (Burkholderia pseudomallei) |  | + |  |  | Melioidosis (Burkholderia pseudomallei)
+35.2 | ויסצרלי (קלה אזר) |  | + |  | visceral (kala azar)
 
-39 | מלריה |  |  | + |  | Malaria
+36 | לפטוספירוזיס |  | + |  | Leptospirosis
 
-40 | מנינגוקוקוס |  |  |  |  | Meningococcal disease
+37 | מחוללים רבי עמידות - כל תוצאת מעבדה חיובית כולל נשאות: |  |  |  | Antimicrobial resistant pathogens - any positive labaratory result:
 
-40.1 | זיהום פולשני |  | + |  | + | invasive infection
+37.1 | אנטרובקטריצה העמיד לאנטיביוטיקה מקבוצת קרבפנם |  | + |  | Enterobacteriaceae resistant to carbapenem class antibiotics
 
-40.2 | דלקת עוצבה |  | + |  | + | meningitis
+37.2 | סטאפילוקוק זהוב עמיד לתרופה מתיצלין ו/או העמיד לתרופות ממשפחת הגליקופפטידים |  | + |  | Staphylococcus aureus, resistant to methicillin or vancomycin (VRSA, MRSA)
 
-40.3 | זיהום אחר |  | + |  | + | other infection
+37.3 | אנטרוקוק פקליס או פצייום העמיד לתרופות ממשפחת הגליקופפטידים |  | + |  | Enterococcus faecalis or Enterococcus faecium resistant to vancomycin (VRE)
 
-41 | מרס קורונה וירוס |  |  | + |  | Middle Eastern Respiratory Syndrome Coronavirus (MERS-CoV)
+37.4 | אצינטובקטר העמיד לאנטיביוטיקה מקבוצת קרבפנם |  | + |  | Acinetobacter resistant to carbapenem
 
-42 | נגיף הקורונה החדש 2019 | + | + |  | + | Novel Corona 2019-ncov infection
+37.5 | פסאודומונס ארגינוזה העמיד לאנטיביוטיקה מקבוצת קרבפנם |  | + |  | Pseudomonas aeruginosa resistant to carbapenem
 
-43 | נורו - וירוס - כל זיהום |  |  | + |  | Norovirus infection
+37.6 | קלוסטרידיום דפיצילה |  | + |  | Clostridium difficile
 
-44 | סארס קורונה וירוס (תסמונת נשימתית חמורה חדה) | + | + |  | + | Severe acute respiratory syndrome coronavirus (SARS-CoV)
+37.7 | קנדידה אאוריס |  | + |  | Candida auris
 
-45 | סטרפטוקוקוס מקבוצה A - כל זיהום פולשני |  |  | + |  | Group A Streptococcus - any invasive infection
+38 | מחלת הנסן (צרעת) |  | + |  | Hansen's disease (leprosy)
 
-46 | סטרפטוקוקוס מקבוצה B |  |  |  |  | Group B Streptococcus
+39 | מליודוזיס (Burkholderia pseudomallei) | + |  |  | Melioidosis (Burkholderia pseudomallei)
 
-46.1 | זיהום פולשני סב לידתי מוקדם (גיל 0–6 ימים) |  |  | + |  | invasive perinatal infection, early onset (age 0-6 days)
+40 | מלריה |  | + |  | Malaria
 
-46.2 | זיהום פולשני סב לידתי מאוחר (גיל 7–89 ימים) |  |  | + |  | invasive perinatal infection, late onset (age 7-89 days)
+41 | מנינגוקוקוס פולשני |  |  |  | Invasive Meningococcal disease
 
-47 | סלמונלוזיס |  |  |  |  | Salmonellosis
+41.1 | זיהום פולשני אחר כולל אלח דם | + |  | + | Other invasive infections including sepsis
 
-47.1 | טיפואיד |  |  | + |  | typhoid fever
+41.2 | דלקת קרום המוח | + |  | + | meningitis
 
-47.2 | פארא–טיפואיד |  |  | + |  | paratyphoid fever
+42 | מרס קורונה וירוס | + |  |  | Middle Eastern Respiratory Syndrome Coronavirus (MERS-CoV)
 
-47.3 | זיהום אחר של דרכי העיכול |  |  | + |  | other gastrointestinal infection
+43 | נורו-וירוס - כל זיהום |  | + |  | Norovirus infeciton
 
-48 | עגבת |  |  | + |  | Syphilis
+44 | סארס קורונה וירוס (תסמונת נשימתית חמורה חדה) | + |  | + | Severe acute respiratory syndrome coronavirus (SARS-CoV)
 
-49 | עגבת מלידה |  |  | + |  | Syphilis, Congenital
+45 | סארס קורונה וירוס 2 - מחלת נגיף קורונה 2019 | + |  | + | Severe acute respiratory syndrome coronavirus (SARS-CoV2) - (COVID-19)
 
-50 | פנוימוקוקוס |  |  |  |  | Pneumococcal disease
+46 | סטרונגילוידס |  | + |  | Strongyloides spp
 
-50.1 | זיהום פולשני |  |  | + |  | invasive infection
+47 | סטרפטוקוקוס מקבוצה A - כל זיהום פולשני |  | + |  | Group A Streprococcus - any invasive infection
 
-50.2 | דלקת עוצבה |  |  | + |  | meningitis
+48 | סטרפטוקוקוס מקבוצה B |  |  |  | Group B Streprococcus
 
-51 | צ'יקונגוניה |  | + |  |  | Chikungunya virus
+48.1 | זיהום פולשני סב לידתי מוקדם (גיל 0–6 ימים) |  | + |  | invasive perinatal infection, early onset (age 0-6 days)
 
-52 | צפדת (טטנוס) |  |  | + |  | Tetanus
+48.2 | זיהום פולשני סב לידתי מאוחר (גיל 7–89 ימים) |  | + |  | invasive perinatal infection, late onset (age 7-89 days)
 
-53 | קדחת דנגי | + | + |  | + | Dengue fever
+49 | סלמונלוזיס |  |  |  | Salmonellosis
 
-54 | קדחת השקע האפריקאי | + | + |  | + | Rift Valley fever
+49.1 | טיפואיד |  | + |  | typhoid fever
 
-55 | קדחת המורגית נגיפית |  |  |  |  | Viral haemorrhagic fever
+49.2 | פארא-טיפואיד |  | + |  | paratyphoid fever
 
-55.1 | אבולה | + | + |  | + | Ebola virus
+49.3 | זיהום אחר של דרכי העיכול |  | + |  | other gastrointestinal infection
 
-55.2 | לאסה | + | + |  | + | Lassa virus
+50 | עגבת |  | + |  | Syphilis
 
-55.3 | מרבורג | + | + |  | + | Marburg virus
+51 | עגבת מלידה |  | + |  | Syphilis, Congenital
 
-55.4 | נגיף אחר | + | + |  | + | other viruses
+52 | פנוימוקוקוס פולשני |  |  |  | Invasive Pneumococcal disease
 
-56 | קדחת חוזרת |  |  | + |  | Relapsing fever
+52.1 | זיהום פולשני אחר כולל אלח דם |  | + |  | Other invasive infections including sepsis
 
-57 | קדחת מערב הנילוס |  | + |  |  | West Nile fever
+52.2 | דלקת קרום המוח |  | + |  | meningitis
 
-58 | קדחת שגרון |  |  | + |  | Rheumatic fever
+53 | צ'יקונגוניה | + |  |  | Chikungunya virus
 
-59 | קדחת צהובה | + | + |  | + | Yellow fever
+54 | צפדת (טטנוס) |  | + |  | Tetanus
 
-60 | קדחת Q - מחלה חדה או כרונית |  |  | + | + | Q fever - acute or chronic disease
+55 | קדחת דנגי | + |  | + | Dengue fever
 
-61 | קמפילובקטריוזיס |  |  | + |  | Campylobacteriosis
+56 | קדחת השקע האפריקאי | + |  | + | Rift Valley fever
 
-62 | קרויצפלד-יקוב - מחלת וריאנט |  |  | + |  | Creutzfeldt-Jakob - variant disease
+57 | קדחת המורגית נגיפית |  |  |  | Viral haemorrhagiv fever
 
-63 | קריפטוספורידיוזיס |  |  | + |  | Cryptosporidiosis
+57.1 | אבולה | + |  | + | Ebola virus
 
-64 | ריקציה |  |  |  |  | Rickettsial disease
+57.2 | לאסה | + |  | + | Lassa virus
 
-64.1 | טיפוס מוריני |  |  | + |  | murine typhus
+57.3 | מרבורג | + |  | + | Marburg virus
 
-64.2 | קדחת כתמים |  |  | + |  | spotted fever
+57.4 | נגיף אחר | + |  | + | other viruses
 
-64.3 | מחלה אחרת |  |  | + |  | Other
+58 | קדחת חוזרת |  | + |  | Relapsing fever
 
-65 | שחפת |  |  |  |  | Tuberculosis
+59 | קדחת מערב הנילוס | + |  |  | West Nile fever
 
-65.1 | חוץ-ריאתית |  |  | + |  | extra pulmonary
+60 | קדחת שיגרון |  | + |  | Rheumatic fever
 
-65.2 | ריאות פעילה |  |  | + | + | active pulmonary
+61 | קדחת צהובה | + |  | + | Yellow fever
 
-66 | שיגלוזיס |  |  | + |  | Shigellosis
+62 | קדחת Q - מחלה חדה או כרונית |  | + |  | Q fever - acute or chronic disease
 
-67 | שיתוק ילדים |  |  |  |  | Poliomyelitis
+63 | קמפילובקטריוזיס |  | + |  | Campylobacteriosis
 
-67.1 | הנגרם על ידי זן פרא של נגיף הפוליו | + | + |  | + | caused by wild-type poliovirus
+64 | קרויצפלד–יקוב - מחלת וריאנט |  | + |  | Creutzfeldt-Jakob - variant disease
 
-67.2 | הנגרם על ידי נגיף הפוליו שמקורו בתרכיב חיסון | + | + |  | + | caused by vaccine-derived poliovirus
+65 | קרונובקטר - זיהום פולשני בילדים עד גיל שנה |  | + |  | Cronobacter spp - invasive infection among infants
 
-68 | שיתוק רפה חד - בילדים מתחת לגיל 15 |  |  | + |  | Acute flaccid paralysis - in children under age 15
+66 | קריפטוספורידיוזיס |  | + |  | Cryptosporidiosis
 
-69 | שעלת |  |  | + |  | Pertussis
+67 | ריקציה |  |  |  | Rickettsial disease
 
-70 | שפעת הנגרמת על ידי נגיף מזן חדש | + | + |  | + | Influenza caused by a new viral subtype
+67.1 | טיפוס מוריני |  | + |  | murine typhus
 
-71 | שפעת העופות באדם |  | + |  | + | Avian influenza in humans
+67.2 | קדחת כתמים |  | + |  | spotted fever
 
-72 | תסמונת ההלם הטוקסי - ממחולל שאינו סטרפטוקוקוס מקבוצה A |  |  | + |  | Toxic shock syndrome (TSS) - other than group A Streptococcus
+67.3 | מחלה אחרת |  | + |  | Other
 
-73 | תסמונת הכשל החיסוני הנרכש (איידס) לרבות נשאי הנגיף HIV |  |  | + |  | Acquired immunodeficiency syndrome (AIDS), including HIV carriers
+68 | שחפת |  |  |  | Tuberculosis
 
-74 | כל מחלה, אשר לדעת רופא או מנהל מעבדה, יש לה השלכות בין-לאומיות משמעותיות על בריאות הציבור, לרבות מחלה הנגרמת על ידי מחולל לא ידוע או על ידי גורם שאינו ברשימה זו | + | + |  | + | Any disease, which in the opinion of a physician or head of laboratory is of potential significant international public health concern, including a disease of unknown cause or source or involving a disease not included in this list
+68.1 | חוץ-ריאתית |  | + |  | extra pulmonary
+
+68.2 | ריאות פעילה | + |  | + | active pulmonary
+
+69 | שיגלוזיס |  | + |  | Shigellosis
+
+70 | שיתוק ילדים |  |  |  | Poliomyelitis
+
+70.1 | הנגרם על ידי זן פרא של נגיף הפוליו | + |  | + | caused by wild-type poliovirus
+
+70.2 | הנגרם על ידי נגיף הפוליו שמקורו בתרכיב חיסון | + |  | + | caused by vaccine-derived poliovirus
+
+71 | שיתוק רפה חד - בילדים מתחת לגיל 15 |  | + |  | Acute flaccid paralysis - in children under age 15
+
+72 | שעלת |  | + |  | Pertussis
+
+73 | שפעת הנגרמת על ידי נגיף מזן חדש | + |  | + | Influenza caused by a new viral subtype
+
+74 | שפעת העופות באדם | + |  | + | Avian influenza in humans
+
+75 | תסמונת ההלם הטוקסי - ממחולל שאינו סטרפטוקוקוס מקבוצה A |  | + |  | Toxic shock syndrome (TSS) - other than group A Streptococcus
+
+76 | תסמונת הכשל החיסוני הנרכש (איידס) לרבות נשאי הנגיף HIV |  | + |  | Acquired immunodeficiency syndrome (AIDS), including HIV carriers
+
+77 | כל מחלה, אשר לדעת רופא או מנהל מעבדה, יש לה השלכות בין-לאומיות משמעותיות על בריאות הציבור, לרבות מחלה הנגרמת על ידי מחולל לא ידוע או על ידי גורם שאינו ברשימה זו | + |  | + | Any disease, which in the opinion of a physician or head of laboratory is of potential significant international public health concern, including a disease of unknown cause or source or involving a disease not included in this list
 
 טבלה ב': מחלות המחייבות הודעה קולקטיבית
 
 בחלק זה, "התפרצות של מחלה" - הופעה של תחלואה זיהומית בהיקף העולה בבירור על שיעור ההיארעות הצפוי באותו אזור או קהילה.
 
-פרט | מחלה | מכוח תקנות בינלאומיות | מיידי | רגיל | בחשד | שם לועזי
+פרט | מחלה | מיידי | רגיל | בחשד | שם לועזי
 
-1 |  | הרעלות מזון ומים | + | | | Food and water poisoning
+1 | הרעלות מזון ומים | + | | | Food and water poisoning
 
-2 |  | התפרצויות זיהומים בבית חולים | | + | | Outbreaks of hospital-associated infection
+2 | התפרצויות זיהומים בבית חולים | | + | | Outbreaks of hospital-associated infection
 
-3 |  | התפרצויות של מחלות אחרות שאינן מחייבות הודעה אינדיווידואלית | | + | | Outbreaks of other diseases that do not require individual notification
+3 | התפרצויות של מחלות אחרות שאינן מחייבות הודעה אינדיווידואלית | | + | | Outbreaks of other diseases that do not require individual notification
+
+4 | מאושפז בבית חולים עם תוצאת מעבדה חיובית לשפעת; לעניין זה, "מאושפז" - אחד מאלה:
+
+(1) מי שמועד קבלתו לאשפוז חל בתוך 14 ימים או פחות מיום קבלת תוצאת מעבדה חיובית לשפעת;
+
+(2) מי שמועד קבלתו לאשפוז קדם בשלושה ימים או פחות מיום קבלת תוצאת מעבדה חיובית לשפעת.
+
+| | + | | Hospitalizations with a positive influenza laboratory result; "hospitalized" - one of the following:
+
+(1) Hospital admission date 14 days or less after a positive influenza test;
+
+(2) Hospital admission date 3 days or less before a positive influenza test.
 
 תוספת ג'
 
