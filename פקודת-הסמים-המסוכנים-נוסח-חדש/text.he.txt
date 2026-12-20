@@ -724,7 +724,7 @@
 
 "עלי קוקה" - עלי אחד הצמחים מסוג אריתרוקסילום (Erythroxylum) שאפשר להפיק מהם קוקאין במישרין או בתהליך כימי;
 
-"קבוצה כימית" - הלידים, הלו-אלקילים, אלקילים, אלק-אוקסידים, קרבוקסילאטים, אצילים, אמינים, אמידים, הידרוקסידים, תיולים, סלנולים, תיואלקילים, סלנואלקילים, תיואסטרים, סלנואסטרים, פנולים, תיופנולים, בנזילים, פנילים, ניטרילים, קבוצות ניטרו, תיאופן, פוראן, תיוציאנאטים (SCN) ואיזוציאנאטים (NCO) ומתילן די־אוקסי;
+"קבוצה כימית" - הלידים, הלו-אלקילים, אלקילים, אלק-אוקסידים, קרבוקסילאטים, אצילים, אמינים, אמידים, הידרוקסידים, תיולים, סלנולים, תיואלקילים, סלנואלקילים, תיואסטרים, סלנואסטרים, פנולים, תיופנולים, בנזילים, פנילים, ניטרילים, קבוצות ניטרו, תיאופן, פוראן, תיוציאנאטים (SCN) ואיזוציאנאטים (NCO), מתיקלן די אוקסי, אלקנים (Alkenes), אלקינים (Alkynes), ציקלואלקילים (Cycloalkyls), פירולידין (Pyrrolidine), פיפרידין (Piperidine) וטטראהידרופוראן (Tetrahydrofurane);
 
 "קנבוס" - כל צמח מהסוג קנבוס (Cannabis) וכל חלק ממנו, לרבות שרשיו אך למעט שמן המופק מזרעיו.
 
@@ -793,6 +793,12 @@
 2ב4ב. ברומו-פארא-מתוקסימתקאתינון Bromo-para-methoxymethcathinone
 
 בעמדה אורתו, מטא או פארא
+2ב4ב1. ברורפין BRORPHINE 1-(1-(1-(4-bromophenyl)ethyl)-4-piperidinyl)-1,3-dihydro-2H-benzimidazol-2-one
+2ב4ב2. בוסינזין Bucinnazine 1-[4-[(E)-3-Phenylprop-2-enyl]piperazin-1-yl]butan-1-one
+
+וכן נגזרות מבניות של חומר זה
+
+ידוע גם בשם: AP-237
 2ב4ג. בופדרון Buphedrone 2-(methylamino)-1-phenylbutan-1-one
 2ב5. בוטילון Butylone 2-methylamino-1-(3,4-methylenedioxyphenyl)-butan-1-one
 
@@ -838,6 +844,9 @@
 וכן נגזרות מבניות של חומר זה
 
 ידוע גם בשם: SGT-151
+3ו. דסניטזן Desnitazene 2-(2-benzylbenzimidazol-1-yl)-N,N-diethylethanamine
+
+וכן נגזרות מבניות של חומר זה
 4. דלתה-טטראהידרו-קאנאבינולים Delta-Tetrahydrocannabinola
 4א. נפטואילאינדולים Naphthoylindoles (3-(1-benzoyl)indole or 3-(1-naphthoyl)indole)
 
@@ -999,6 +1008,11 @@
 10ג1א. α-מתילטריפטאמין α-Methyltryptamine 2-(1H-indol-3-yl)-1-methyl-ethylamine
 
 ידוע גם בשם: αMT, AMT Syn: αMT, AMT
+10ג1ב. אם. טי. 45 (MT-45) 1-cyclohexyl-4-(1,2-diphenylethyl) piperazine
+
+וכן נגזרות מבניות של חומר זה
+
+ידוע גם בשמות: I-C6 / NSC 299236
 10ג2. מוסקימול Muscimol 5-(aminomethyl)-1,2-oxazol-3-one
 
 ידוע גם בשמות: Agarine; Pantherine
@@ -1025,6 +1039,10 @@ x בעמדות 6,5,4 או 7
 10ח. N-מתיל טריפטאמין N-Methyltryptamine 2-(1H-indol-3-yl)-N-methylethanamine
 
 ידוע גם בשם: NMT Syn: NMT
+10ט. ניטזן Nitazene 2-(2-benzyl-5-nitrobenzimidazol-1-yl)-N,N-diethylethanamine
+
+וכן נגזרות מבניות של חומר זה
+10י. אוריפבין Oripavine (4R,7aR,12bS)-7-methoxy-3-methyl-2,4,7a,13-tetrahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-9-ol
 11. פאראהכסיל Parahexyl 3-hexyl-1-hydroxy-7,8,9,10-tetrahydro-6,9-trimethyl-6H-dibenzo(b,d)pyranum
 11א. פס"י PCE N-ethyl-1-phenylcyclohexylamine
 11ב. פה"פ (פספ"י) PHP (PCPY) 1-(1-phenylcyclohexyl)pyrrolidine
@@ -1525,6 +1543,7 @@ CF3 בעמדות אורתו, פרא או מטא
 ידוע גם בשם: Syn: PAL-593, 3-FPM, 3F-Phenmetrazine
 6ח. נבילון Nabilone (6aR,10aR)-rel-1-Hydroxy-6,6-dimethyl-3-(2-methyl-2-octanyl)-6,6a,7,8,10,10a-hexahydro-9H-benzo[c]chromen-9-one
 6ט. קטמין Ketamine 2-(2-chlorophenyl)-2-(methylamino)cyclohexan-1-one
+6י. קסילזין Xylazine N-(2,6-Dimethylphenyl)-5,6-dihydro-4H-1,3-thiazin-2-amine
 7. האיזומרים האופטיים, הסטראואיזומרים, האסטרים והאתרים של כל אחד מהחמרים המפורטים בסימן זה, אם לא מועטו במפורש.
 8. (נמחק).
 סימן ג'
